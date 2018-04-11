@@ -1,6 +1,5 @@
-Inicialmente se utilizó la librería minim de Processing. Es una biblioteca que utiliza la API de JavaSound, se utilizó el paquete “Analysis” este contiene clases para analizar el audio en tiempo real, el paquete “Signals” el cual contiene las clases de señales que se pueden aplicar. Para simular las notas de una Lira se utilizó una señal triangular.
+Para generar sonidos se utilizó la librería _minim_ de Processing, es una biblioteca que usa la API de JavaSound. Se incluyó el paquete “Analysis” y este contiene clases para analizar el audio en tiempo real y también el paquete “Signals” el cual contiene las clases de señales que se pueden aplicar. Para simular las notas de una Lira se utilizó una señal triangular.
 
-Para generar sonidos se utilizó la librería minim de Processing, es una biblioteca que usa la API de JavaSound, se incluyó el paquete “Analysis” y este contiene clases para analizar el audio en tiempo real y también el paquete “Signals” el cual contiene las clases de señales que se pueden aplicar. Para simular las notas de una Lira se utilizó una señal triangular.
 
 ``` Java
      MyNote(float pitch, float amplitude, int enableD)              //Onda a sonar con parametro (frecuencia, amplitud, habilitador de distorcion)
