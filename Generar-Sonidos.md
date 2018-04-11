@@ -18,7 +18,7 @@ Para generar sonidos se utilizó la librería _minim_ de Processing, es una bibl
 }
 ```
 
-Para el manejo del volumen y la distorsión de la señal se deben actualizar los valores de la variable level como se muestra a continuación.
+El manejo del volumen y la distorsión de la señal se deben actualizar en el momento en que estos tienen un cambio, por lo que los valores de la variable level se modifican como se muestra a continuación.
 
 
 ```Java
