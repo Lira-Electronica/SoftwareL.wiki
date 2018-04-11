@@ -22,3 +22,7 @@ _**Figura 1: Interfaz gráfica de la Lira**_
 _**Figura 2: Vúmetro con un volumen muy alto**_
 ##
 
+##
+##
+##
+[Regresar a la página anterior](https://github.com/Lira-Electronica/Inicio/wiki)
