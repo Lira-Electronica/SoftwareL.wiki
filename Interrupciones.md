@@ -1,19 +1,19 @@
-## **Serial events**
+### **Serial events**
 
 Este módulo se encarga de adquirir los datos que llegan en cada interrupción, identificando la cabecera (_**0xFF**_) y se guardan los bytes siguientes en el orden de llegada. Esto se realiza mediante una máquina de 9 estados donde el primer estado omite la cabecera y los 8 siguientes se encargan de almacenar en variables de tipo _byte_ los bytes siguientes. Los datos de los sensores analógicos contienen 12 bits, es decir, se reciben en dos bytes. Por lo tanto, con la llegada de un byte que tenga datos de un sensor analógico se espera al siguiente estado para realizar la decodificación. Además de adquirir los datos, la máquina de estados se encarga de enlistar los valores de interés en una lista del tipo _entero_. A partir de esta lista, se realiza el procesamiento de los datos. 
 
-## **Decode (Analógico)**
+### **Decode (Analógico)**
 
 Esta función se encarga de unir todos los bits de los sensores analógicos. Estos bits llegan por canales. Cada canal contiene 2 bytes y tienen la forma 0DDAAAAA 0AAAAAAA, donde A representa un bit analógico y D un bit digital. La función _decode_ devuelve el valor entero de los doce bits analógicos transformando la forma 0DDAAAAA 0AAAAAAA en 0000AAAA AAAAAAAA.
 
-## **Decode(Digital)**
+### **Decode(Digital)**
 
 Esta función devuelve el estado del sensor digital (0 ó 1) dependiendo de la recepción del segundo o tercer bit más significativo, esto se debe a que la variable de entrada es un byte de la forma 0DDAAAAA. 
 
 La función Decode, transforma 0DDAAAAA a 0D000000 (segundo bit más significativo) o 00D00000 (tercer bit más significativo).
 
 
-## **Variables**
+### **Variables**
 
 Por último, se guardan en las variables de procesamiento los valores de la lista de datos.
 
