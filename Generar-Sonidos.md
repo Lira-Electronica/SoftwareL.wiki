@@ -65,6 +65,8 @@ Para el control del volumen se aumenta la amplitud de la señal en pasos de 1/10
 }
 ```
 
+
+
 ##
 ##
 ##
