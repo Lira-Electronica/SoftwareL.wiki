@@ -1,3 +1,5 @@
+## **Señal de Audio**
+
 Para generar sonidos se utilizó la librería _minim_ de Processing, es una biblioteca que usa la API de JavaSound. Se incluyó el paquete “Analysis” y este contiene clases para analizar el audio en tiempo real y también el paquete “Signals” el cual contiene las clases de señales que se pueden aplicar. Para simular las notas de una Lira se utilizó una señal triangular.
 
 
@@ -15,6 +17,7 @@ Para generar sonidos se utilizó la librería _minim_ de Processing, es una bibl
          out.addSignal(this);                                       //Se activa la funcion sonar de la libreria Minim
 }
 ```
+
 
 
 Para identificar la distancia a la que se encuentra cada nota se utilizó la ecuación obtenida con la tendencia exponencial: _valor = 54.952*exp(-0.015*a). _
@@ -79,6 +82,16 @@ Para el control del volumen se aumenta la amplitud de la señal en pasos de 1/10
 ```
 
 ## *Distorsión*
+
+Mientras menor sea el número de alph, mayor será la velocidad de disminución de volumen. Por lo que para generar este efecto se aumenta ese número en 0.05
+
+```
+if(enableD==0){                                              //Sucede cuando no hay distorcion
+         alph = 0.9;                                                //Velocidad de disminucion de volumen alta 
+       }else{                                                       //Sucede cuando hay distorcion
+         alph=0.95;                                                 //Velocidad de disminucion de volumen lenta
+}
+```
 
 Se utilizan 4 señales con diferentes amplitudes, tres  de ellas tienen un _delay_ de tiempos distintos amentando en un factor de 5, y en la cuarta señal se modifica la frecuencia. Con este algoritmo se creó la distorsión de la señal de la onda sonora.
 
