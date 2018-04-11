@@ -51,7 +51,7 @@ Luego, entre cada nota se tiene una distancia de 1cm aproximadamente. A cada una
 } 
 ```
 
-## *Volúmen*
+## *Volumen*
 
 Para generar el ángulo se realizó un mapeo a través de la ecuación obtenida de la tendencia lineal de la curva, tomando los ADC desde 0° a 180°.
 
@@ -77,6 +77,8 @@ Para el control del volumen se aumenta la amplitud de la señal en pasos de 1/10
      amplitud=0.8;
 }
 ```
+
+## *Distorsión*
 
 
 
