@@ -18,7 +18,19 @@ Para generar sonidos se utilizó la librería _minim_ de Processing, es una bibl
 }
 ```
 
+Para el manejo del volumen y la distorsión de la señal se deben actualizar los valores de la variable level como se muestra a continuación.
 
+
+```Java
+void updateLevel(){                                              //Actualiza la amplitud de la onda
+         level = level * alph;                                     //Se multiplica la amplitud actual por el factor de velocidad de disminucion de volumen
+         triangle.setAmp(level);                                   //Se modifica la amplitud de la onda
+         convert(level);                                           //Se eleva el valor de level para el vumetro
+         if (level < 0.01) {
+             out.removeSignal(this);                               //Se elimina la señal de audio si su amplitud es muy pequeña
+         }
+}
+```
 
 Para identificar la distancia a la que se encuentra cada nota se utilizó la ecuación obtenida con la tendencia exponencial: _valor = 54.952*exp(-0.015*a). _
 
@@ -93,17 +105,6 @@ if(enableD==0){                                              //Sucede cuando no 
 }
 ```
 
-
-```Java
-void updateLevel(){                                              //Actualiza la amplitud de la onda
-         level = level * alph;                                     //Se multiplica la amplitud actual por el factor de velocidad de disminucion de volumen
-         triangle.setAmp(level);                                   //Se modifica la amplitud de la onda
-         convert(level);                                           //Se eleva el valor de level para el vumetro
-         if (level < 0.01) {
-             out.removeSignal(this);                               //Se elimina la señal de audio si su amplitud es muy pequeña
-         }
-}
-```
 
 Se utilizan 4 señales con diferentes amplitudes, tres  de ellas tienen un _delay_ de tiempos distintos amentando en un factor de 5, y en la cuarta señal se modifica la frecuencia. Con este algoritmo se creó la distorsión de la señal de la onda sonora.
 
