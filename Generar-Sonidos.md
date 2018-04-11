@@ -83,9 +83,9 @@ Para el control del volumen se aumenta la amplitud de la señal en pasos de 1/10
 
 ## *Distorsión*
 
-Mientras menor sea el número de alph, mayor será la velocidad de disminución de volumen. Por lo que para generar este efecto se aumenta ese número en 0.05
+Mientras menor sea el número de alph, mayor será la velocidad de disminución de volumen. Por lo que para generar este efecto se aumenta ese número en 0.05.
 
-```
+```Java
 if(enableD==0){                                              //Sucede cuando no hay distorcion
          alph = 0.9;                                                //Velocidad de disminucion de volumen alta 
        }else{                                                       //Sucede cuando hay distorcion
@@ -95,7 +95,7 @@ if(enableD==0){                                              //Sucede cuando no 
 
 Se utilizan 4 señales con diferentes amplitudes, tres  de ellas tienen un _delay_ de tiempos distintos amentando en un factor de 5, y en la cuarta señal se modifica la frecuencia. Con este algoritmo se creó la distorsión de la señal de la onda sonora.
 
-```
+```Java
  if(e_n==1 && pitchN>0){ 
         newNote = new MyNote(pitchN, amp,e_d);                          
         delay(5);
