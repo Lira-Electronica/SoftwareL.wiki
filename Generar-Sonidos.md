@@ -51,6 +51,19 @@ Luego, entre cada nota se tiene una distancia de 1cm aproximadamente. A cada una
 } 
 ```
 
+## *Volúmen*
+
+Para generar el ángulo se realizó un mapeo a través de la ecuación obtenida de la tendencia lineal de la curva, tomando los ADC desde 0° a 180°.
+
+```Java
+float angulo_Cal(int X, int Y){                         //Calcula el angulo con respecto al eje X el acelerometro
+  float angulo,aux;                                     //No se usa el eje Y porque no llega informacion suficiente  
+    aux=0.1528*X - 91.279;                              //Funcion de aproximacion de angulo por variacion del valor ADC del eje X
+    angulo=aux*57.2968;                                 //Conversion de radianes a grados
+  return angulo;
+}
+```
+
 Para el control del volumen se aumenta la amplitud de la señal en pasos de 1/10, en un rango de 0 a 1, con un crecimiento del menor ángulo posible 0°, al mayor ángulo escogido de 180°.
 
 ```Java
