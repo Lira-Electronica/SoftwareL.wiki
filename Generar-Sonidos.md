@@ -1,3 +1,5 @@
+Inicialmente se utilizó la librería minim de Processing. Es una biblioteca que utiliza la API de JavaSound, se utilizó el paquete “Analysis” este contiene clases para analizar el audio en tiempo real, el paquete “Signals” el cual contiene las clases de señales que se pueden aplicar. Para simular las notas de una Lira se utilizó una señal triangular.
+
 Para generar sonidos se utilizó la librería minim de Processing, es una biblioteca que usa la API de JavaSound, se incluyó el paquete “Analysis” y este contiene clases para analizar el audio en tiempo real y también el paquete “Signals” el cual contiene las clases de señales que se pueden aplicar. Para simular las notas de una Lira se utilizó una señal triangular.
 
 ``` Java
@@ -28,7 +30,15 @@ float distancia(int a){                                 //Calcula la distancia d
 
 Luego, para asignar los sonidos correspondientes a cada distancia, se tomaron las frecuencias correspondientes a la _Octava 5_.
 
+![Frecuencias Naturales](https://github.com/Lira-Electronica/SoftwareL/blob/master/Frecuencias%20Notas%20Naturales.png)
 
+_**Tabla 1: Frecuencia para las Notas Naturales.**_
+##
+
+![Frecuencias Sostenidos](https://github.com/Lira-Electronica/SoftwareL/blob/master/Frecuencias%20Notas%20Sostenidos.png)
+
+_**Tabla 2: Frecuencia para las Notas Sostenidos.**_
+##
 
 ``` Java
   if(flagN!=1 && anteriorN==0){                                         //flagN indica cuando suena la nota actual, anteriorN indica si se levanto la baqueta
