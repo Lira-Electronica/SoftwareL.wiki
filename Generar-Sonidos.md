@@ -50,6 +50,21 @@ Luego, entre cada nota se tiene una distancia de 1cm aproximadamente. A cada una
     }
 } 
 ```
+
+Para el control del volumen se aumenta la amplitud de la señal en pasos de 1/10, en un rango de 0 a 1, del menor ángulo posible 0° al mayor ángulo escogido de 180°.
+
+```Java
+  if(angulo<20 && angulo>=10){
+    amplitud=0.1;
+}
+.
+.
+.
+  if(angulo<90 && angulo>=80){
+     amplitud=0.8;
+}
+```
+
 ##
 ##
 ##
