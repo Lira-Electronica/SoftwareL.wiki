@@ -40,6 +40,8 @@ _**Tabla 1: Frecuencia para las Notas Naturales.**_
 _**Tabla 2: Frecuencia para las Notas Sostenidos.**_
 ##
 
+Luego, estas frecuencias se implementaron dependiendo de las distancia de las notas
+
 ``` Java
   if(flagN!=1 && anteriorN==0){                                         //flagN indica cuando suena la nota actual, anteriorN indica si se levanto la baqueta
     if((dis1>=12)&&(dis1<14)){                                          //Rango de distancias a la cual se selecciona la frecuecia pitch 
