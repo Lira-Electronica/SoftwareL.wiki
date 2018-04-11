@@ -83,6 +83,7 @@ Para el control del volumen se aumenta la amplitud de la señal en pasos de 1/10
 Se utilizan 4 señales con diferentes amplitudes, tres  de ellas tienen un _delay_ de tiempos distintos amentando en un factor de 5, y en la cuarta señal se modifica la frecuencia. Con este algoritmo se creó la distorsión de la señal de la onda sonora.
 
 ```
+ if(e_n==1 && pitchN>0){ 
         newNote = new MyNote(pitchN, amp,e_d);                          
         delay(5);
         newNote = new MyNote(pitchN, amp-0.2,e_d);
@@ -91,6 +92,8 @@ Se utilizan 4 señales con diferentes amplitudes, tres  de ellas tienen un _dela
         delay(15);
         newNote = new MyNote(pitchN-100, amp-0.1,e_d);}
 ```
+
+
 
 ##
 ##
