@@ -1,3 +1,21 @@
+Para generar sonidos se utilizó la librería minim de Processing, es una biblioteca que usa la API de JavaSound, se incluyó el paquete “Analysis” y este contiene clases para analizar el audio en tiempo real y también el paquete “Signals” el cual contiene las clases de señales que se pueden aplicar. Para simular las notas de una Lira se utilizó una señal triangular.
+
+``` Java
+     MyNote(float pitch, float amplitude, int enableD)              //Onda a sonar con parametro (frecuencia, amplitud, habilitador de distorcion)
+     {
+         freq = pitch;                                              //Frecuencia de entrada
+         level = amplitude;                                         //Variable global que almacena la amplitud de la onda
+         triangle = new TriangleWave(freq, level, out.sampleRate());//Forma de onda con parametros(frecuencia, amplitud,rango de sonido)   
+       if(enableD==0){                                              //Sucede cuando no hay distorcion
+         alph = 0.9;                                                //Velocidad de disminucion de volumen alta 
+       }else{                                                       //Sucede cuando hay distorcion
+         alph=0.95;                                                 //Velocidad de disminucion de volumen lenta
+       }
+         out.addSignal(this);                                       //Se activa la funcion sonar de la libreria Minim
+}
+```
+
+
 Para identificar la distancia a la que se encuentra cada nota, se utilizó la ecuación obtenida con la tendencia exponencial _valor = 54.952*exp(-0.015*a). _
 
 ```Java
