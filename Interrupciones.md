@@ -13,7 +13,7 @@ Esta función devuelve el estado del sensor digital (0 ó 1) dependiendo de la r
 La función Decode, transforma 0DDAAAAA a 0D000000 (segundo bit más significativo) o 00D00000 (tercer bit más significativo).
 
 
-
+## **Variables**
 
 Por último, se guardan en las variables de procesamiento los valores de la lista de datos.
 
