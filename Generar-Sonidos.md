@@ -27,7 +27,7 @@ float distancia(int a){                                 //Calcula la distancia d
 }
 ```
 
-Para asignar los sonidos correspondientes a cada distancia, se tomaron las frecuencias correspondientes a la _Octava 5_.
+Al asignar los sonidos correspondientes a cada distancia, se tomaron las frecuencias correspondientes a la _Octava 5_.
 
 ![Frecuencias Naturales](https://github.com/Lira-Electronica/SoftwareL/blob/master/Frecuencias%20Notas%20Naturales.png)
 
