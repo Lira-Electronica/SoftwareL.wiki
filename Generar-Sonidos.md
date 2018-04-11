@@ -18,7 +18,7 @@ Para generar sonidos se utilizó la librería minim de Processing, es una biblio
 ```
 
 
-Para identificar la distancia a la que se encuentra cada nota, se utilizó la ecuación obtenida con la tendencia exponencial _valor = 54.952*exp(-0.015*a). _
+Para identificar la distancia a la que se encuentra cada nota se utilizó la ecuación obtenida con la tendencia exponencial: _valor = 54.952*exp(-0.015*a). _
 
 ```Java
 float distancia(int a){                                 //Calcula la distancia del primer sensor analogico 
@@ -28,7 +28,7 @@ float distancia(int a){                                 //Calcula la distancia d
 }
 ```
 
-Luego, para asignar los sonidos correspondientes a cada distancia, se tomaron las frecuencias correspondientes a la _Octava 5_.
+Para asignar los sonidos correspondientes a cada distancia, se tomaron las frecuencias correspondientes a la _Octava 5_.
 
 ![Frecuencias Naturales](https://github.com/Lira-Electronica/SoftwareL/blob/master/Frecuencias%20Notas%20Naturales.png)
 
@@ -40,7 +40,7 @@ _**Tabla 1: Frecuencia para las Notas Naturales.**_
 _**Tabla 2: Frecuencia para las Notas Sostenidos.**_
 ##
 
-Luego, estas frecuencias se implementaron dependiendo de las distancia de las notas
+Luego, entre cada nota se tiene una distancia de 1cm aproximadamente. A cada una de estas distancias, se le asigna una frecuencia específica que corresponde a las notas musicales.
 
 ``` Java
   if(flagN!=1 && anteriorN==0){                                         //flagN indica cuando suena la nota actual, anteriorN indica si se levanto la baqueta
